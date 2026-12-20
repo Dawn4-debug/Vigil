@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vigil – The AI assistant that lives in your menu bar</title>
+<meta name="claude:search" content="Product website for Vigil, a macOS menu bar AI chatbot. Liquid glass design in the style of an Apple product page. Covers the global shortcut, selected-text capture, slash commands, Groq/OpenAI/Anthropic/Ollama models, vision, personas, themes, privacy, FAQ and a DMG download.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<meta name="description" content="Vigil is a free, open-source AI assistant for macOS that lives in your menu bar. Select text anywhere, press a shortcut, and ask. Works with Groq, OpenAI, Anthropic and local Ollama.">
+<meta property="og:title" content="Vigil – The AI assistant that lives in your menu bar">
+<meta property="og:description" content="Select text anywhere on your Mac, press a shortcut, and ask. Bring your own key or run fully local with Ollama. Free and open source.">
+<meta property="og:type" content="website">
+<!-- Replace YOUR-USERNAME with your GitHub username (and use your real site URL if you host elsewhere). Upload og-image.png next to index.html. -->
+<meta property="og:image" content="https://Dawn4-debug.github.io/Vigil/og-image.png">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Vigil – The AI assistant that lives in your menu bar">
+<meta name="twitter:description" content="Select text anywhere on your Mac, press a shortcut, and ask. Free and open source.">
+<meta name="twitter:image" content="https://Dawn4-debug.github.io/Vigil/og-image.png">
+
+<style>
+:root{--a:#cfb174;--a2:#8db7d9;--a3:#ec8b56;--bg:#07080a;--text:#f5f5f7;--muted:#a1a3ab;
+--g:rgba(255,255,255,.07);--gb:rgba(255,255,255,.16);--gs:inset 0 1px 0 rgba(255,255,255,.32),inset 0 -1px 0 rgba(255,255,255,.05),inset 0 0 22px rgba(255,255,255,.04),0 18px 50px rgba(0,0,0,.45);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--a);outline-offset:3px;border-radius:10px}
+/* living backdrop */
+.orbs{position:fixed;inset:0;z-index:-1;overflow:hidden;background:var(--bg)}
+.orbs i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;transition:background 1s;animation:drift 26s ease-in-out infinite alternate}
+.orbs i:nth-child(1){width:55vmax;height:55vmax;left:-15vmax;top:-12vmax;background:var(--a)}
+.orbs i:nth-child(2){width:45vmax;height:45vmax;right:-12vmax;top:18vh;background:var(--a2);animation-delay:-8s;opacity:.4}
+.orbs i:nth-child(3){width:50vmax;height:50vmax;left:20vw;bottom:-25vmax;background:var(--a3);animation-delay:-15s;opacity:.35}
+@keyframes drift{to{transform:translate(8vw,6vh) scale(1.12)}}
+/* glass primitive */
+.glass{background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.03));border:1px solid var(--gb);box-shadow:var(--gs);backdrop-filter:blur(28px) saturate(190%);-webkit-backdrop-filter:blur(28px) saturate(190%);position:relative;overflow:hidden}
+.glass::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(420px circle at var(--mx,30%) var(--my,0%),rgba(255,255,255,.14),transparent 55%);opacity:.9}
+.glass::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;background:conic-gradient(from 160deg at 50% 50%,rgba(255,255,255,.6),rgba(255,255,255,.03) 20%,color-mix(in srgb,var(--a) 60%,transparent) 45%,rgba(255,255,255,.03) 65%,rgba(255,255,255,.42) 85%,rgba(255,255,255,.6));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.85}
+body::after{content:"";position:fixed;inset:0;z-index:50;pointer-events:none;opacity:.08;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.rv{opacity:0;transform:translateY(28px) scale(.985);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.card.in:hover,.feat div.in:hover,.pers div.in:hover,.provs div.in:hover,.steps li.in:hover{transform:translateY(-6px)}
+/* nav */
+nav{position:sticky;top:calc(14px + env(safe-area-inset-top,0px));z-index:20;margin:14px auto 0;width:min(760px,calc(100% - 28px));height:50px;border-radius:980px;display:flex;align-items:center;gap:22px;padding:0 8px 0 20px;font-size:13px}
+nav b{font-size:15px;font-weight:600;margin-right:auto;display:flex;align-items:center;gap:8px;position:relative;z-index:1}
+nav a.l{color:var(--muted);position:relative;z-index:1;transition:color .2s}nav a.l:hover{color:#fff}
+.pill{display:inline-block;background:linear-gradient(180deg,rgba(255,255,255,.35),rgba(255,255,255,.08)) ,var(--a);color:#16130d;font-weight:600;padding:9px 20px;border-radius:980px;font-size:14px;border:0;cursor:pointer;font-family:inherit;box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 8px 24px rgba(0,0,0,.35);position:relative;z-index:1;transition:transform .2s,filter .2s}
+.pill:hover{filter:brightness(1.08);transform:scale(1.03)}
+nav .pill{padding:7px 16px;font-size:12.5px}
+.ghost{color:#fff;font-size:17px;position:relative;z-index:1}.ghost:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.hero{position:relative;text-align:center;padding:80px 0 20px}
+.hero::before{content:"";position:absolute;left:50%;top:-120px;width:min(1100px,140vw);height:700px;transform:translateX(-50%);background:radial-gradient(closest-side,color-mix(in srgb,var(--a) 24%,transparent),transparent);filter:blur(30px);pointer-events:none;z-index:-1}
+.mark{width:96px;height:96px;border-radius:27px;margin:0 auto 32px;display:flex;align-items:center;justify-content:center;animation:fl 7s ease-in-out infinite alternate}
+.mark svg{width:50px;height:50px;fill:#fff;position:relative;z-index:1;filter:drop-shadow(0 4px 16px color-mix(in srgb,var(--a) 80%,transparent))}
+@keyframes fl{to{transform:translateY(-10px)}}
+::selection{background:var(--a);color:#111}
+h1{font-size:clamp(50px,9.4vw,112px);line-height:1;letter-spacing:-.047em;font-weight:700;margin:0 auto 20px;max-width:920px;background:linear-gradient(180deg,#fff 30%,rgba(255,255,255,.62));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-size:clamp(19px,2.6vw,27px);color:var(--muted);max-width:680px;margin:0 auto 32px;line-height:1.35}
+.cta{display:flex;gap:26px;justify-content:center;align-items:center;flex-wrap:wrap}
+.req{color:var(--muted);font-size:13px;margin-top:14px}
+/* hero stage */
+.stage{margin:64px auto 0;max-width:880px;border-radius:34px;min-height:540px;text-align:left;padding:0}
+.stage.glass{background:radial-gradient(600px 300px at 80% 10%,color-mix(in srgb,var(--a2) 45%,transparent),transparent),radial-gradient(500px 360px at 10% 90%,color-mix(in srgb,var(--a) 40%,transparent),transparent),linear-gradient(160deg,#16181d,#0a0b0e);box-shadow:var(--gs),0 70px 140px -40px color-mix(in srgb,var(--a) 40%,transparent)}
+.mbar{height:30px;background:rgba(0,0,0,.22);display:flex;justify-content:flex-end;align-items:center;gap:16px;padding:0 16px;font-size:12px;color:#eee;position:relative;z-index:1}
+.mbar svg{width:15px;height:15px;fill:#fff}.mbar .on{background:rgba(255,255,255,.25);border-radius:6px;padding:2px 6px;display:flex}
+.doc{position:absolute;left:30px;top:66px;width:300px;color:#8b8d95;font-size:13px;line-height:1.7;z-index:1}
+.doc mark{background:color-mix(in srgb,var(--a) 35%,transparent);color:#fff;border-radius:4px;padding:1px 3px}
+.pop{position:absolute;right:34px;top:42px;width:390px;border-radius:22px;padding:16px;font-size:13px;z-index:2;background:linear-gradient(145deg,rgba(255,255,255,.16),rgba(255,255,255,.05));border:1px solid var(--gb);box-shadow:var(--gs);backdrop-filter:blur(34px) saturate(200%);-webkit-backdrop-filter:blur(34px) saturate(200%)}
+.top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:11.5px;margin-bottom:12px}
+.chipx{border:1px solid var(--gb);border-radius:980px;padding:2px 10px;background:var(--g);color:#fff}
+.sel{border-left:2px solid var(--a);padding:3px 10px;color:var(--muted);margin-bottom:12px;font-size:12px}
+.u{background:color-mix(in srgb,var(--a) 28%,transparent);border-radius:14px 14px 4px 14px;padding:8px 13px;margin:0 0 10px auto;width:fit-content}
+.a{padding:2px 2px 12px;color:#ececf0;min-height:104px}
+.caret{display:inline-block;width:7px;height:14px;background:var(--a);vertical-align:-2px;animation:b 1s steps(2) infinite}
+@keyframes b{50%{opacity:0}}
+.comp{border:1px solid var(--gb);border-radius:14px;padding:10px 13px;color:var(--muted);display:flex;justify-content:space-between;background:rgba(0,0,0,.2)}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:40px auto 0;max-width:860px}
+.stats div{border-radius:22px;padding:20px 14px;text-align:center}
+.stats b{display:block;font-size:34px;letter-spacing:-.03em;position:relative;z-index:1}.stats span{color:var(--muted);font-size:13px;position:relative;z-index:1}
+/* sections */
+section{padding:100px 0}
+h2{font-size:clamp(36px,5.8vw,72px);letter-spacing:-.042em;line-height:1.04;margin:0 0 20px;font-weight:700;max-width:820px;background:linear-gradient(180deg,#fff 35%,rgba(255,255,255,.6));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:clamp(18px,2.2vw,23px);line-height:1.4;max-width:680px;margin:0}
+.center{text-align:center}.center h2,.center .lead{margin-left:auto;margin-right:auto}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:52px}
+.card{border-radius:30px;padding:36px}
+.card>*{position:relative;z-index:1}
+.card.wide{grid-column:1/-1;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.card h3{font-size:28px;letter-spacing:-.02em;line-height:1.15;margin:0 0 12px}
+.card p{color:var(--muted);margin:0 0 10px;font-size:17px}
+.kbd{display:flex;gap:10px;justify-content:center}
+kbd{font:600 24px -apple-system,sans-serif;min-width:62px;height:62px;border-radius:16px;display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(145deg,rgba(255,255,255,.2),rgba(255,255,255,.05));border:1px solid var(--gb);box-shadow:var(--gs);padding:0 16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tags span{font:13.5px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--g);border:1px solid var(--gb);border-radius:10px;padding:5px 11px;color:#fff}
+.cmdl{list-style:none;padding:0;margin:14px 0 0}
+.cmdl li{display:flex;gap:14px;padding:9px 0;border-top:1px solid rgba(255,255,255,.08);font-size:15px;color:var(--muted)}
+.cmdl code{font:14px ui-monospace,Menlo,monospace;color:var(--a);min-width:96px}
+.provs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:48px}
+.provs div{border-radius:26px;padding:26px}.provs div>*{position:relative;z-index:1}
+.provs h3{margin:0 0 6px;font-size:24px}.provs p{margin:0;color:var(--muted);font-size:15.5px}
+.provs small{display:block;margin-top:12px;color:var(--a);font:13px ui-monospace,Menlo,monospace}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px;text-align:left}
+.feat div{border-radius:26px;padding:28px}.feat div>*{position:relative;z-index:1}
+.feat svg{width:30px;height:30px;stroke:var(--a);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px;transition:stroke 1s}
+.feat h4{margin:0 0 6px;font-size:19px;letter-spacing:-.01em}.feat p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.5}
+.thr{display:flex;flex-direction:column;gap:10px;font-size:14px}
+.thr div{border-radius:16px;padding:12px 14px;display:flex;justify-content:space-between;gap:10px;background:var(--g);border:1px solid var(--gb)}
+.thr em{font-style:normal;color:var(--a);font-size:12px}
+.ver{display:flex;gap:8px;margin-top:12px;font-size:13px;color:var(--muted);align-items:center}
+.ver b{background:var(--g);border:1px solid var(--gb);border-radius:8px;padding:2px 9px;color:#fff;font-weight:500}
+.trim{margin:10px 0;text-align:center;font-size:12.5px;color:var(--muted);display:flex;align-items:center;gap:10px}.trim::before,.trim::after{content:"";height:1px;background:rgba(255,255,255,.15);flex:1}
+.pers{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:48px;text-align:left}
+.pers div{border-radius:24px;padding:24px}.pers div>*{position:relative;z-index:1}
+.pers h4{margin:0 0 6px;font-size:19px}.pers p{margin:0;color:var(--muted);font-size:15px;line-height:1.45}
+.sws{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 20px}
+.sw{width:128px;border-radius:20px;overflow:hidden;font-size:13px;cursor:pointer;padding:8px;background:var(--g);border:1px solid var(--gb);color:var(--muted);font-family:inherit;text-align:left;transition:transform .2s,border-color .2s}
+.sw:hover{transform:translateY(-3px)}.sw[aria-pressed=true]{border-color:#fff;color:#fff}
+.sw i{display:block;height:68px;border-radius:13px;margin-bottom:8px}
+.acc{display:flex;gap:12px;align-items:center;color:var(--muted);font-size:14px}
+.acc button{width:30px;height:30px;border-radius:50%;border:2px solid rgba(255,255,255,.35);cursor:pointer;padding:0}
+.acc button[aria-pressed=true]{border-color:#fff;box-shadow:0 0 0 3px rgba(255,255,255,.2)}
+.tbl{width:100%;border-collapse:collapse;font-size:16px}
+.tbl td{padding:15px 4px;border-top:1px solid rgba(255,255,255,.1);vertical-align:top}.tbl td:first-child{color:var(--muted);width:34%}
+.panel{border-radius:30px;padding:14px 30px;margin-top:44px}.panel>*{position:relative;z-index:1}
+details{border-top:1px solid rgba(255,255,255,.1);padding:18px 4px;position:relative;z-index:1}details:first-of-type{border-top:0}
+summary{cursor:pointer;font-size:19px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";color:var(--a);font-size:26px;line-height:1;transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:10px 0 0;color:var(--muted);font-size:16px;max-width:760px}
+.dl{text-align:center}
+.icon{width:140px;height:140px;border-radius:32px;margin:0 auto 28px;display:flex;align-items:center;justify-content:center}
+.icon svg{width:72px;height:72px;fill:#fff;position:relative;z-index:1;filter:drop-shadow(0 4px 14px color-mix(in srgb,var(--a) 70%,transparent))}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:56px 0 0;text-align:left;list-style:none;padding:0;counter-reset:s}
+.steps li{counter-increment:s;border-radius:24px;padding:26px;color:var(--muted);font-size:16px}.steps li>*{position:relative;z-index:1}
+.steps li::before{content:counter(s);display:block;font-size:34px;font-weight:700;color:var(--a);margin-bottom:4px;position:relative;z-index:1}
+.steps b{color:#fff;display:block;font-size:18px;margin-bottom:4px}
+footer{padding:30px 22px 56px;color:var(--muted);font-size:12.5px;text-align:center;max-width:900px;margin:0 auto}
+#toast{position:fixed;left:50%;bottom:calc(30px + env(safe-area-inset-bottom,0px));transform:translate(-50%,30px);opacity:0;pointer-events:none;padding:13px 22px;border-radius:18px;font-size:14px;transition:.3s;z-index:30;max-width:90vw;text-align:center}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:860px){.grid,.card.wide,.feat,.steps,.pers,.provs{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.doc{display:none}.pop{position:relative;right:auto;top:auto;margin:22px auto;width:calc(100% - 28px)}.stage{min-height:0}section{padding:70px 0}nav a.l{display:none}.card{padding:28px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
+.logo{display:block;width:100%;height:100%;object-fit:contain}
+.mark{width:150px;height:150px;border-radius:0;margin-bottom:18px}
+.mark img{filter:drop-shadow(0 24px 50px color-mix(in srgb,var(--a) 35%,transparent))}
+.icon{width:180px;height:180px;border-radius:0;margin-bottom:16px}
+.icon img{filter:drop-shadow(0 24px 50px color-mix(in srgb,var(--a) 30%,transparent))}
+.note{max-width:780px;margin:30px auto 0;border-radius:26px;padding:26px 30px;text-align:left}
+.note>*{position:relative;z-index:1}
+.note b{font-size:18px;display:block;margin-bottom:6px}
+.note p{margin:0 0 14px;color:var(--muted);font-size:15.5px}
+.note p:last-child{margin-bottom:0}
+.cmd{display:flex;align-items:center;gap:12px;justify-content:space-between;background:rgba(0,0,0,.28);border:1px solid var(--gb);border-radius:16px;padding:8px 8px 8px 16px;margin:0 0 14px;box-shadow:inset 0 1px 6px rgba(0,0,0,.4)}
+.cmd code{font:14px ui-monospace,SFMono-Regular,Menlo,monospace;color:#fff;overflow-x:auto;white-space:nowrap}
+.cmd button{font:600 13px -apple-system,sans-serif;color:#fff;background:linear-gradient(145deg,rgba(255,255,255,.22),rgba(255,255,255,.06));border:1px solid var(--gb);border-radius:980px;padding:7px 16px;cursor:pointer;min-width:76px;transition:background .2s}
+.cmd button:hover{background:rgba(255,255,255,.22)}
+details p a,footer a{color:var(--a);text-decoration:underline;text-underline-offset:3px}
+footer a{color:#fff;margin-right:14px}
+.fl{margin-bottom:14px;font-size:14px}
+</style>
+</head>
+<body>
+<div class="orbs" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<nav class="glass" aria-label="Main">
+  <b><img src="data:image/webp;base64,UklGRjIIAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSHgCAAABDrq2bauVI0ulx3oFGmZmZmZmZjuryP4Gl1PK7OasO8IIM46YmSFiZhbcZnonazrn7qtzI2IC+BeDsCuqx1Vurx647bkPvi1MR8p3Hz5786lV5aBqXNeuMODfKAK1rsFTTj/ynel4sQPKPq5GYSC/IigrvicYd/FjA+TMRecIMwPwOi7oaVTKMPgFQWRbbe1/wyDLQSAr4HxU2qqGMohZoLZsJdcYpAWIFAdcrbZdjcKABVrrbo2712Q5CGXFveOsr0WhQGu+HP+k+d4Q+715clzb1zTsqsZ9Qx4wKch1eGBIX2xL2xzcus6kINjhWh7M1UbiTxoHkh1OevXdOv3dIqeJpZymfkjrSpOBaAXbIcmCzwqhSsRZbZ8xGchWnInHPi05XSxqd6cg3fnzyCljnLudOveyEcoEL39C3cffgXgpqBP87/+//wp1klLnPoVQJrCvU2fvQU4Zw11KnfSnIN35FS8WOV0sL/hZVyGjS3HlrAUHviiEKhG/3y7EjSajSsELMXPpvg9FaBL50FmdtGjpOZPRpPC2nDRm5qo1tyOlyOF2tTN52KQFa3c+ZzJ6FM86bycNS0ZPW7r+6Ksmo0bhj6y3MjppDxk/a9XG48+avKBEGM8e15WzyiHtRs/wiXNXbz5wu0FWUCEKOG9XlxO5p1Ft9o2cPG/1tu0X3jfICwqEgffddr9aJ4/sa9qoFicjJ89b5bf23/S5AXKWDhJhBlBav3XbKnUjk7gWhVpzychJc5Zt2mFPXPtqajreeTlhLS+bM2mkxrUoDKB1l4yYMHPRmu07+djAdY+88WVWdIZ8/9kb9rqBY7yT15Qz/YgkrkdhAFZQOCCUBQAAEB8AnQEqYABgAD4pEIVCoaELVVQMAUJYwDP1L6QIR6Yq9rnboeYzoNegB+qvWHegB5Z3stfsv+1VxJmaHsvzAT1J+R34gbBn/eePm8I9ST+qf9T+wex/no+hv/B7gn8m/rX+5/Nzu6ei7+pJFf/eS0R5nt+qwXnlTvLHTzwK/L/Qvrb4+RrndrigPgRACb2CqeLIXognc1Ipivz5R0nY1Q4XLHWAOC6+A00bUJwNZQ0+Fxk7YAHv0xz639o9pUV+K1jtMkOoV/bwbDrM9Uw+UXLWupQJP1Top1kP8VyBSE4VDYHYRamsmAVf4eqmsSmFOyu42d0UmsGim90dPLAoxwAA/v/+WBPLUUz7809KKpNYuwih4QYo8nfNtjpXWpmvOXey+LaMMW+GaceTdSsrQHzeqW8dmPIooMMI8ulovC1n4R0abL5eMkcqeUgQJ/4iciPOor9KvfiL2rl8YEk2BXfD/8HOneUI2MHj+ZVQDaJBCFyrCcSHItbqPcErD0VVG10d7iwSi/iTj0YpNqSNV8/j/du0MZF1ODEOulYR7nfee4YKrSB6A6CREw/wrcr38wDc4X55iVafIXHkv/wCe/09uM/+jxwE+f7jqYoWkPWqo/pJaoauscwDuBtdHC+3fgeffqcUrzbCaCoV/gP/kMfXNVfE+na1mjpyL4DDlyXgmMSWwe9YVkeA5vZmr3azLsz/3GL82oPhfotEMpTovOmYF33s9hDQoducQRnnlg6Ie7bofj/DUhEUuDz090Dni4y5KCmohOeDlUbEB5lv8plv3u/5CAnUMZZQPjNm//Aaf/Qeozq30PWIS6fIvHrP/8uT5HW4jfJfxFASHTWjt78nFYOhncV7yks8lmKKdcmImFAxbcXkag7o0rv5yYkCa8TneMDVInmjCOAmj6O++KJf6cbFd1fO15y3u6DY5DBZEcTyeYVb7F5V5eKkFgeS5k/k679/9Fv0QMILfG2bJzBxjcbb+LaZNPx53K4vP8DWJxrlNyn9wmJLpU3cBbCDLvBzbPQlTnWVSKFS566984yLqaWv0x5ICcdICBYz01e5jAxw/tWSEh3cHS6Et9Wi9O0sSdsrfi7cOvQ9OdH13qLwIahMNPn5/1eyL6uHlQsYiMc/q9HB+pANP5fyW/8+madVjLXZ96Iv/1ZNPkb/Lk8zLQpQmcUlMbhDiJBWdzneuJj/y5oMmk8m6CClcKmUc7s7yomnjcOuRc7W6+xk/0X7od3XgRrlTthtA4Ip28+j3dPtE6FdcrkEKWQsxxvqBwIaWhaQTSXx14+3XbmwxgdqRXXLvRJeiy4ONchdvZstRLis8gcnlwtM4x6ia0I7xtnMs7NJQDHKuN9KP0VmWgTn5CXwPUJRTThJP1tKrv4Sp2csaPTn1eVJBDuljeAymfyz5AFvXxODy/vcxVLf1HEJiqvUxrzpSGX3kxXInvwa+A/0oXa5XaJnhjLvNBKpitjFe7VTEShXOtQmGCUGD44r0Sa/66IZifa7BBoEsKa33udt8vY/g4rpo5RO4m/0YLt/snuRKLIYUEXcB3F5aVaeF8RaXwHADKXdeskS5qWGluWHL3xOPLjMBlpd/5COtVg4cYGS6rgL4YFe97uoxmigSwFpHOfAoX6r+N2uJE8KRsMpr5pYc0qEqurAm4ZS2AmlhmgByzAY2wksh5CXY/ZMcomJVBrwo3i/aU1LI5MnXeuvb83sMhxfTtQ1xjDSF/bVAKNWmZ2MCnpW9f+56/BukO2dI0Z6L8Vsf7rHj/g8SOL+7V5+CDyisn60vc5gZ7+T+aPQ3AV+Rh7qoq/jGj9L6NlOJW8FZsSGpTBmAgtgKYZL/cXGkrxRCxrRv1aBwNgI4GyppRkGwT1KsNPDCqceAcPhvToYsB3mowWAUkTcDQAA" alt="" width="24" height="24" style="border-radius:6px">Vigil</b>
+  <a class="l" href="#summon">Summon</a><a class="l" href="#models">Models</a><a class="l" href="#features">Features</a><a class="l" href="#style">Style</a><a class="l" href="#privacy">Privacy</a><a class="l" href="#faq">FAQ</a>
+  <a class="pill dlbtn" href="#download">Download</a>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="mark"><img class="logo" src="data:image/webp;base64,UklGRu4gAABXRUJQVlA4WAoAAAAQAAAAPwEAPwEAQUxQSHIPAAABGQVtJCk5epz3L5jfQUT/J0C2KVVj4RlWiqqu5i8cNGRJtMEEYR4FbdswCX/a3UUQERMARsCyI3+tG3T9tP//X3rcf8sf5ELJv/d7ZqVzZo4mf+dGwHJ7QUgbBumiZRGli+4ETmsZQjrjMAv3B8GjXRmFsYSB61wsVsti21BYFtMbRiCki4LCch0xAROAZ9r+9ZfbjMMxhFFhZmYmhZmZmd8IMzMzMzMbwpw4nBjCzPn9zmbOX5v/V+VdaUO/cDT/MLwAabZzGd6RKrXuzkiV5qncfSepPFum5GwYq1SxypSucsLwDZb3uPLOqfQOpNku0PGOqjDDGXXKL53KMDN3hsp5BYytqpxxl/mHOel2tnPrKjuq3FG1Y1fxRMQE/Kp3//+DVU8wdbzelJR1mGadTtK3YKYU+xZ0igj9MT1herXHSL/TQOgNQOiGdc1U4LpgBwFkGswxAFkg9KZvqrQDLiCAoF6vIED6AoF0wjRqRxDsk/5epRxDCASyLrETIVOBEDtxXQRBFNRrEzoJJJCeEAiEbpgepSsIYo+gIBV6TYJ0FpJOCMnF0GIQwjQpBOPrUhWxo9jntNciSKRIJyRpF6uv9TrDYEtLYqYIo1prxoubj8lQVewYkaBXIURKFZKQceS1X2O1nehyLvXy9jj6rU7ysZd8wjnT5fDqu3ef5iVO+5IvduodS/XiL3HmMIhKyDGvYoBAkpAuEOa+6qu0s1zDdV77VcwaU+7qyxz63M/6bC/wsl7SCsPQ6ZIkECDrtwCBhKSlrzWWXnG2z543fOX0WiVTiqSF7imf7imf5oVWN15CHWpPWkICAbI+g0AgQJK01sb6SqtXfSs3czTAQEJrYZpVZARe+Wkf5wkPGjfSWksSIBAI6/v09LZk5itsvsk7uFpgIG1kaq4ywr6P94gf9prOkpbeTnhjMKTbkpmbLuU2b28GA23OtG1lhKd4iJNscpa0Tgjr8fSlQyfzbD/xLdwTWNuc6dzawrvc4rbtmadLJ31Z/0AIpNtp43Ju6K4PZ2DemOKHcPj3/HWWx9ZJF0JYrydpGdl9Zbd/PdTMmPorX/Nf593NmJaE9XuAhEDG5ZWbuFGkUYANubEbX1keAyEBst5KSLdl+QrPetnURiG2yufe1P8up6VLsh5KR3qTZr2W62BoFGQb+PV/qbaEXjtZXwQECIQktGHntV4+hKIMfNC/7BwaSQgEQMh6QBYOAVrWjr8maijOVL76+LU0IISFvb51FCC04dL3oDYKtFWu4KihEQAX2uu3DpAAHnBZhEINBx8vENa5K8uCAQjJ5hWKdvNKQghkAV1VfsNAm1G4mxuEN2LXRD322ZbWKN7VVxtdt1xzftNx0zIpHpbP1Bawg64moqAizl5uB1LAO/afiaigomsh0SvU+dlfikL+kl3zCrJgrjUpe8Bx93NhGclzLo3SL9JVhA6K4nhyUkycoomiPegaKAgqdeW4rY1SdjzVcSsVFRy5yqCo4LDy4selFhPmuIuuDILqvIuLVIlKlv+Mwv6z5aBiZ7o0Qk7qsPPJt8aSMlufbOdQOxi59FBCdVh54adqlaKu7SdfdGWw68kuizjUqePD1lDYqd+V2jFMLjuEoq5tfMZnbkNpDe0bnulj19Rhjl0S5dwqyw9CKO7wwEtYe0wuOugQ69q2JzppG8praKd/4m1rtTJPdjnktEVy5B9RZ+U11sP33D4fR2VBmfQQYP5fmPJC7nTWWgMEmejW5DTaphvc7JwCH73+8+yeN6RXYpwQZBFoS7fN0EqM1223PswbgGCQSW1NnLXdV7oPocjDTf/E2mgfQowTgayFtE03S52XWaufe8zueUXAADLJLS2cv4OkzJD9Zg0wYmRSW9NC81h678slFHrjuq94baUSASMxTgCyHPPY/m3UsdRSj//k5Y0V6RpkcnMMHoQpNeT6EsAOMsFNNI+PyzwvodjDdV3Gz88rESRORotloX6+moFWbo0reu/n/UUFDAaMi3bagvjumqkFRx2vfsNmEMDIBLdksQ+m4OQa/xUMYmRS83Tb/3wooeDDmU/5x4ks7OK1duigj3/bWHo/8cdb59K1E+MinebJPv5E6R/laefYAWSiE198ia3k4uyovxuN2JnYlvN+/A9q0VF5q4vOpN84EVnT2f1Liv+tXrr1SYyL1hq0Fh6/Lb+jf74CxggE46KcttaC/lB+O5cEMMbIhLYW7PH13gE1AMbIZDY0LX1ffr+4BEYiECcCTRa+J2UXfnFZMEhkUrPHluNnin+2RtekBieiYTVNKz8ikWiAOAHH1rJ4EwCDEFn8duZxb5reBoyEVPrjItA0liyzt2AMYiASmcBG03obiJEIkUlsmmNrvQEEY6QbiYt2WsmbYiqXHPR2EOSiJ6i3gILsss7zRpgrzRti1/G221tElyW9LSRXmHoLKHn3/7v/3/3/7v93/7/7/93/7/5/9/97H9e0N4DiXmEt+Ci/NbrihC2n+xHLTlbtAE7WM3+k+JfY6y72FiDgXmGx9n/lt0kEnLTm2Be/L79T1dCbybo/rLXHG8COiAh1ova4Z9lPX9HKrrF1VATjhCzTgvn87zVll2HfJr2i4OKdt2Xtp692YMnJ/jtGESRM5rJYpvn0u0NL79CXnysKAoKLs5yPrD1+fsHSO91SVNBOr4vx9GKOvTspufDuKirEBRZ9WW0x+/r5h1ZybTjPrCogIDgJLPcauX//7YdiuclF/2ZWQcUKMrF7bE4/H7mBWm6VDUc2+4lM6mKyBi5Eyi1cCFUEBZwM1prGbN6wq1lqtl0bVoaqoohM4MJac1ybHfoD1FKrnOxL5lrtRURwcZiwzHG1/iQptfCTQ632gnRlAtcy7WBY+Yafb5aZ7ee/4RcHe1EUmcw1x2nVcd+nppZZ5SfPONZatdoFmdRljmt1GA8ZWpm14UnGoWqtdkEmdzIYh5VjfyC1xGoudOzKYK12QZnINVqDabXW4dFJiYXHGmqt1VrtIioulkREFajbnvKc+9RWXHX81103sqmxmTGnuYSQkGNWf+m2KfEv+/+ZdP7Mhl1SIklC3fbWH/tutRVWnW840zGbGrhvZi435ykLJMPD3WGjtOtDffEoYfeZw9BlFHIahrrt6fffcxiLaphd5MLn29QwO2KOF5NIAYI7H+hW/9QUlOOWx/y57YGwMXN+IU/m1KAr337InQytoOr49cf871ID2fGwi5ESOhiBemmPcuHz1VZMdfY+O25+y2hIh5HLTUKwgFFm9/NfFzaF5Lj/d+23GmLgPpuNpUs5dgaJ4Mq3b7zbmhSRtjc9408sBSKZmRkuRYqIAQLUAx73VLc7tCKqs0d6q/22jADBjbnwPHdGSIV6wANe3fUOYwENm7/h3W9pyyhNSO7bsEOXIvVUasQgmd/L7qsaxuIZNn/KY/zfKgRDZJvLT85TI11htutN7+LctRVOnW397bOds6cb5jDS5UidnAtG6gkPevB7PKq2oqnzI+/r5j50eyMGAmyuMXkySgQwwzmf/ZHv+fjaCqbON93nR59h12gAIslgpEuSOkwN1BjBrB11oXd8lz+trVjqfP8fPuI6958biLGB5iqT84gRgdS2dsBJ//7uzj2MhTLMznh/Zzt8y7wGIMSQbUa6NHUiIBiorWbtsGO//o6vprYiqbPTPeQHHrdlbggYCN05vTDJuYAgYGA452e910efS1IcMn7G49/yh+4a6Q8EyFkuPhIDJAgChmHjph9+79uitsKoIz/+h5+9bfuIAQJBAnPepcnTgkBNREidzT79S85/cE0KQuc7fnuPt1hdbQKJNiCQdbjCdCKAGMEgyGGHHPiZ56O2Yqhj3ufjjjjrFgKhG0MAcuhalFNBQBCIDIf9zddvvJ2Dqa0Iams7HmH7bfzvlpEIBAIQAkzoGiQRjAY7gBDWVmYHfvCex4zapr6a0bf+vC8+4rWW5gihNwFi6OZak1NBMIhEINUDDn34U93av0TbVFczsuHRPvdvz3JkmkAkhG4g7MWjp0AQQDDEuvkXT/qY8yPOADWZ0rTBcxy49q2Hv/pyixgIQCCwLl2LSCSIoQLSlYCe0Gf4vH/5uXcLlWTqUhr+wEXWznqubE9AAhCAhiFIeq44AmJEIkYQMIB87NryeOa//vXDoJJMUUqDLaf/yecZPnk8EwQMEIAQCTGEvXyQiDEaAY0gRDDzturR/3Ke798JVEimHoUGbP+QZznFvpnV7YYgJMYEiIkxRHJ9RjCm0hUwCBLAcZyPw+r8rb5/nwseTVfN1GISuvs+37Hv/mNrs3FYG0JAAsQAoduMgajrEkYiAgIIAgaJGds4tnmGtRzwv39wJX/wp+cMU+6urQcd9CJ/c6Tz0bU6DBWQ0BsIQIAQiXH1kdNgZ9u4m9a49/X3ffPfv/af//XhT7/88u2nT58+PW6ML7777rt/+eaHP/6wn778x3/+32/3r9/tQWvIOqPIacsLGJ2cjsFmNvcg2z7/4af9/M0PX/3u93/8+Pj4uOuGmM+fPn36p///9tvffvvL9338/EVlsGSRJoIOLXsBRE/NcZZt9+6e2bb6/NPnz91ny9ANMGTl8bh/7ONjq+aZLbKElhxb5kWMsByH2cFsh+V0mdGy3JLLGslyug5ZDi2ELFrmhYxoh7E90XZvTfdOmmc2shsgo3lmO9ljaGly+rDgMS3zYkbOM7aTuZtjmzzdWqO5DRuttZPj1GhaBGW1HFvmBY2EYcyObTCr2UnmNKMbYGRO21naEmQhTYjWMi9qBA1msNGmNWiYziYMvVpDmM7WoUFranTQgsfQMi9siDmdsbatYfaY5TgNGiOv+SwaNDku3RNatGgJS5N5eSMxzWa5b5bBaCfHpiGv/9A0TzeCLGSRJq1lXuQ8c7AxrDVYjAYN7QZoaNCIBa2FrKDlNPNChzBPb2uYhpGhWZhevQlLQ0ZoQksQEy3m5Q6JHTaMYR2a08XkFgwTy2k7LERMkNZkXvSQ47DN0zOtnVhYtwAWltPWJM+sEbSYlz7kOIMdljldaxnZjZCRtZbTrENOgybzGoacz3G6i1mOC9ONMGE5LjGPyTGnTea1DB1mB9Y8cxmxGyFGlme2nLbQZF7RIHKc5665ZVtnp0HTxLyywQ7LWsM0GdlNkZFpQmtZWGRe4zy5rHl6YXRDjLA83bIgzKsdo7GYjOZ0uhEmp41MLBoxr3wMzdPTCbsRcj55uiHm9R9h0A5MJ7fl5LRBmFtx6DCnsemmmGInOsytuYMWhuymyBDW3LIzN+/8PfNWUDggVhEAABBlAJ0BKkABQAE+KRSIQyGhIRHp5IwYAoSzt2/ENlakCB6sYq5fvf8h+W/SDdNYIHopIx9XPbn8j/Wfxm7fHmAfwb+3dN3zAf8/+3fsB7wnoP/aL2AP0z/83YXegB5X37Z//T5Yv7T/lv2+zEJRvgN98SzRfd38Z/X/pV++3abwCHoblj8j/o/QXxAP4h/OP9Hxu3mHsBfyb+if+j+5+xh/4f5r0GfR/7PfAX/K/7b/xP7t+9Pec/eD2YxgEa6v+NK5F8g8DXOLdkdD3b4KRQIZG40RXjBT9dnXAuQd97Kugo3PRrrK5Yfayvssi9K2qVgeXDYSbBWI0nNpreB8mV3WuaFffhJPIGmWwR5zuKJ4vch8e3hd9KTeDT/3lMiyeYOg3V7CjWU8+ru5ZHs6TBx3mb5vaDX7wWKuwDX7RV9S6S5CF4kH/2sqgw5td+cc2R1rO0lQ+JXhjgLOzjZZSVv7s91akwC8kFP+QfvG7a7PG7zOyiLU9nmsnf4smuNHATTCj0BxL15zDUuNgqaaQmLyesUC+RgP8F3N1TFkZZBDxSLnIBBSxkzmqv3O/c/5SUlD+rPftjZfvBj1RS/ckeyl7natw4ImGIGbPpMRCNMhBmqr8BzkccTxPUD+MEGdP1GxbhVAF77WQrVMIPbhUt5smlfFmR5qXvKwSk0/aGENtGzs4RAGvhgfjkDEGz8s4fVMJL6IlhvBN/ClKgt3T/6sbJgj9YWr1G5ET6++XssN3SrO6VBYDFZ2rBFLo5I7d6fiTfa0q3/i7IWBfuMK7GSqeu5xBVL4vvlSaAil0t0zN83aRmOueznB6L6gWtS0MoM2yBJngNPGZUt0eobw7SOvrj9H04E4ehVn50nfnQIWRtkNJ2HgjaFED8btLNmCdY3k5Kcid/0X9ruyB9LPItmIqVzKypIVe4izL3sQXw9bseiVnqwA9eGVPyabUuCQ7y7MrZgV0Ue4/VEk2qPu8eyLXR6IHyqBtIMRW0vaI43qpRfrDG2/CZ7vA0rvW+hcxfjvVyhr2BMJyFh/FkA467bRtcG9SL43GxxRCSsGOtEVgM3JDvmFF8g8DXXRrq/4xQAA/v8NZAAAAMHry3GZ9FKtwU/ahE5Omrq23hO50TTCZiYGoF9XUu2JYlzbZW0fdjEfkklweupBUgGwGxINUgj4/Jr2ivWc604ZsoK4MIg6IBEB7l1ngArd3Rab5uW0WJ+tfWfu9q3DXxrPH8Vscbpp4HdE9xxACdLUuGgRGY+9dbCvls5NB1wXbfrDik/NYtdxdzz6SUXd827prkkwCSBeuU6arjFQ9r/qFaR2RoDGXpitcmFofz64tQ03dhNhtXrXhF254WqlmvuOTsz2fL9cFNlwXaEZKvlCAdQwadm7qFODmOwbvc4LUDqsM77f+QRpPSpYjQtHuVx0HzuKyYweCa9tnSnp0XIVrGH+HAjhhJCZ09mslKKbSG07jOc4FpUvIbRPvkB1qYqWsba7TZt9GKNNiGbBGRVtYIAAGYKzpBFZWvKJ1FvvYtPWOA6joWDWp05JiVjjUdvPoqv0+bt9X3nNCPiS+9JfhqcQLYBON9k3ytZW2eXnN2keA8W9HhFyWRstlZjTvFwOqZqm1Ll0PsjfjUiOEFTiat4b0wLLR02xln0/I0L+k84WLpHNqgJhsGuseWtfYhwqT2vIWfYTi8vwLxm50Ojvwdb5eGTlod/JqV9pxyh7GlluHRmedOJo0y5uS9ucEJli9VIWdYbLRddr1ruWFE7+tC7rHy8VBDZiAClTA/t3LyX+fOp+4nQygcBbgSVRbtjRIeUgpugWWybLjoSw2tg5Whpuo1BHOf0bhilAo9yYr/tiJhWxkJC+/+1vJWO55mFSZhoYheiuAPZsJW2L9mVpsqCGZQg7Y0d7CDZgBso8d2y805peJJqm9gPiUGoyBshrkDJz1n8wzcJuhZfy8D5SoHDDOlDMyttTr87cxlmFo77xE+dvfvOcTAikTW8kbva4o/aHn94j6vsO+NiWm5Bw5AM9bzyWl7g31Jcqtv8EpS+Iqg1htaJfu0HG8+OKC0GKiE2sejwsGaex6wki5aKceXoTdzYcTEnTh/h6KfrRAAlu9i0qxjHD/h0DORjG3D3eFtbAL74q8XcwgJ77yDca8suatgWLEJh900UuHI9V7V28unt8e2DoSXeXzi2pyPHQgImNrC5w0OD/09Wr/+K9/+e/4wPFALJM2rO5d+mr8TsTeWI7dhDkeXDaOZiFuAkPuFuwTEsRgKVbv0NI1W/ae35B3sU9LOMln58iyHrFwzuPibpjlttgpZwvF9uacCGrgnwo/nOAb0v4f7kfPYQKgwnApeDWFhseN/tiQvriAyWyxiu0IP0oa07Ntp/7NMc/+1CP+rvj1RP0bxXuaj5Jdvma8iknR3HOvSqhMflfqcIz+dfWWFEZJ2Rvae/zRnyoGyDTwC8u4kah/xOghFlQn3qa/+5RFgUB53hNJm5DM5cmJMvTXoO3VuwOWhfvbp6/3D9Da7nO6Uu/y9IpoGeYvBI24LMWgnweS/izMviL1q2shFteqlMWl0Vvw9/6cpP7MPuJHas1iWCGVOVciAdfx0K2zVRz/PqfX3WKY+3z8qh6fI8wrvzQnY9mVJ6zPHkdxFwiLV3J1vUjt5ww4WOANpb/3//BAPUvuUPffSbq/Vikzt3hoAGtXd4nYZEGfHex+qFtr23frbvQRFUXZ6GMLTsF+SJ5G4s/7NKxlO4Z7mGCizHpO8MLU79hhD152+JgOgbkHUfEID9bZxKYAYYBFL5EriiYpe5caADAMuHvfXa/TAw0stmV4bVWOdEjcHelf6/eFILPT5E/yzxCYt+1e51EjkKkNlX9/+/1DPn1e3/sFf80FzFfH/tg0S6ziMsPgUGaVtZrcRiZjLXBQT0HKZPQW6hj9Zn+l5gKePejznFxSKHtWQlc6T++6loZbVoxpA539oTsBuwB2Oo+owjt5MJcAqd464BzEa4C7Y//xRL3gbGZqhfEthenR/XNo6wUNJYhiyvpObhlTAF1gbTZtgRx43r9L+L9Kcb6xdSHN8BY0ukR2uqTHCFEAQC3/3CkBhmNfXQOYdIaM4XTd8zOXtdUvJ2eyInGyU3YXLj7XT5GA8/wbMtBH5aD+7f/ut0Q+XuywiGBEeq2shJkODhXF5I57IS4BoLUdVoZnFkgOrAMyVHrYbLxXwEHrqfWH07K1QcOVjHdEL4fB8BATDOlmwqz43E/eEDSUGeSl5IyZf7prOwQiZf9lbwvXSkUq3Qc1moYRoErevUtO1MoxmSXIzipnwU/2SRcdt500HIzEZ65MgMvP05AbYKF8yOo8AnR9xfbyH0YMRyvdTvnjffctj8kHf+sO0e09AY7jQmYAG3kh5qhfGFZ/v/j/g9EsjA1WRYGRFDC/hjvNF0d1YByrvZr1X+GmF/1SMoadadl7Q2zGHqncBD/Yuzg2tUc/YngOdgz7ASK2Q1Hm9p98doSSQLv45dOUO7coDgCGBUGWbYT2TzY1GGA919g0s3DOGbjsxAz3A4SjniwaX+T+mmB5YbpdF595NwVTUifXew/S4sYJHb4BBIP8jDFHU8mE039txGid7vDxxM6prN52AcVBwN7ucoNypqUD+IRUXPsTVCCp20caBY3kO/O0KO7FedxBnJ7+k8J6OESqO2zuRCcuABJu0/5mnhze/Ut0lUbYmx4cWGMDeoKegBdUP/WalbniEP1Ioqgwd70wwUvMDOgtRHB0SHeg1L3yalE9yLdwfPZKfzX42wbXZlYe71pYheBoLuXAucSWtYAwaA5yVAh1KAoTflj5To84uCI2TpqRE5SwiMtI5zIJtQfihWe5XbwkN/U7s/MhTOF7KJ1+fU3X7cSaizNd4DroW/A1N8PeU3W/NcJpyPBn3YSVpgepjr1MwlFGKpCIzit7HzuyotTkU8XyiYraM71rFOJuBr+fvJ0o+AgdIrDEhYDkIri7SWxZgFOdvLdaKF/oGT0tDay+wr800/8bhkf1e/7f8znM165lk9dySy2/mZq1I71FOKmR2XqqHU3vuQ3FNXrJOWpoaMNlfOjETEFZRqXLz3/1Bs5O0nf9phKCoBo+0IZFZcOWknJg3N4P5oSxLAvAzVyYJjHEr3JW0dN8RFUK6+2IDX3vgR2/+y2JmwC0IYPucH5wa5ncyWoXCbfwQwGjqWG9b5bzLDQKpVt/2sZLPddzFCi7Gc/fG+BvSX69TF+hTwFpvB8VS0MP+9RpiWoD7g5MdSE0k/m1jpVwnH9tNBFnGnjnwqXPLqncLcZXzcr44Jv8eCIVERH1OWGHG9biG7FDJsg0SGcxuciFG9O4a+/52dmCT+Yg0MdLJZDAnpqpSqFRk+2FnZWoFHmv97x15rqth4NeZRC50i4/3pi3WLs+g9MjVmdpSui6sWUivCOzyUrXOZEiA6T2V3gPjkDL/HqQSnd5tEQimbfun0kdJBdi7TGgNct7/Z9LGeaeSwHVXKxIPnVesE+76G/VfW4gA3dbwlGzfrkDN19DxmR0cO75p2d/uFOP9qTNrYcnUk/o2gEoPEi5IN5DY0o/uyz3SZXyGHjWouhQjt6QgoQMaQLLiV16vt8F9bHi5xyFKtgt6IVMHu1626erfiywZqeYOUqs69XJmtyAf53tx8r0aGqoVnbDLCVr4DrZQPW1zxx65aQ70BhC3eqzDkBp+D3pYOFoK2SqLF/wxEOI4elU85qH7VcYJC2k041DZhk3fzUSdQmlr9PfUhbpZrjfYIBC2H3i+eNU/Z1LD7sT0aY0JhCcUliYNs2MeSBMTkjJ4zYCgPFQOny6qq1KFJdhx3HqvtDbw192JVbSSxW9dxMpP6iMGAtw44PHS1QTW+RjMjdkD/W5zOBMELOqSKGNr9wse3BIdBEuvu6ixNyw97Im5dV8ksq5Ozdni1UcjByRydS3MTp3+DWzl/zeDm2PK7/UeSRdj5vCKEdugYL6kUOJ3fvGarawZ8lx2P9NVPHEnARxR+o40WK0OVmZTAAUEB145A7HqC4Pe4N3lyJpxOMgMENb8y9Ur+79SRyV3XEfxIleoy2m5OEOzPZbnxCvCg6LhsghJqi2IOYV2xY8tgD12Nij2CXr2Zei+nbFzGRGlUaHc0esbodqt1jI6vkIICE8TNACs5NLaHR5zxLSrkMgjU5qRjnsHwmRm7gBykS9zMBy30W/t736hDLZ0Zl2oBmnafn5HwX//jqg/qjpf4d0IlxhqxiOatw1jX+xoabuOeUUWJkoovZOIcCI+plVCO575YDV52dSywhBCB8VYRHqaMvaYBoM8FchMAAfxJN6Ujhtcfo0qDhQoVJgAA6wCD7TtaavYjkrYotZPcGuuaGC+HZp5zY6sDhk/Va6hgN/dHoXuzT/zwyUPDhla25aam2U3iqhQn4xCoRaExMfk2KQF7yRMW6CoYvRLTfE7yEsWQBaRozJ7bQc/8wXipctT/WqT20IQ5vMPb5n3cw78Vy9Kd3PXwmdvS9cFNVod/XfYLJwYnG09ya7Q+AswZy+uoaHTeNBWKZysAiY3GTWDwsaA5siVl7S/1fVmdblGxoaWrjepd0HiJj5p22YMeJNO1B4FI8gMW3TQL5dUvjfG58J8to9DhlzqyLdcjGnvHxBABxiH0c6SQi2WaS4TRz5lmdkaAT30QbgOw16FA+ubjC/+GPdNm3swqMq4AAADubB9xcMQ6O/3KNi7GsIr/z2y9Kk2bhdOIMswNMhqQQ8Tle9cG4PH1F2W5o+72QXB8zn2UcEZV2jZRuaYmXp9kCcV7UsvcvBIh8Q/pTLAdQ4xhieXgY5h0hU7TeQRpEjoOzHZIuKGbMxxn/H4TMYyQaYtKJmlTLzrrlibo8G5h5uSVS4jAaAAVidnYYVKBMfKq/ogAOQ8mAGWWw4AAAAAAAAAA=" alt="Vigil app icon" width="160" height="160"></div>
+    <h1>Intelligence, one keystroke away.</h1>
+    <p class="sub">Vigil is an AI assistant that lives in your Mac’s menu bar. Select text anywhere, press a shortcut, and ask.</p>
+    <div class="cta"><a class="pill dlbtn" href="#download" style="font-size:17px;padding:12px 28px">Download for Mac</a><a class="ghost" href="#features">Explore features ›</a></div>
+    <p class="req">Free · macOS · Bring your own API key, or run fully local with Ollama</p>
+
+    <div class="stage glass" aria-label="Vigil in the menu bar">
+      <div class="mbar"><span>Mon 9:41</span><span class="on"><svg viewBox="0 0 24 24"><path d="M12 5C6.5 5 2.7 9 1.3 12c1.4 3 5.2 7 10.7 7s9.3-4 10.7-7C21.3 9 17.5 5 12 5zm0 11a4 4 0 110-8 4 4 0 010 8zm0-6a2 2 0 100 4 2 2 0 000-4z"/></svg></span></div>
+      <div class="doc">Latency spikes were traced to the <mark>connection pool exhausting under burst load, because idle sockets were never reclaimed</mark> after the deploy. We shipped a timeout fix on Friday, but the regression test still fails intermittently on CI.</div>
+      <div class="pop">
+        <div class="top"><span>New conversation</span><span class="chipx">Anthropic · claude-sonnet-5-5</span></div>
+        <div class="sel">connection pool exhausting under burst load, because idle sockets were never reclaimed…</div>
+        <div class="u">/explain</div>
+        <div class="a" id="typed"></div>
+        <div class="comp"><span>Ask anything, or type /</span><span>⌘↩</span></div>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="glass"><b>4</b><span>AI providers</span></div>
+      <div class="glass"><b>6</b><span>slash commands</span></div>
+      <div class="glass"><b>4</b><span>themes and accents</span></div>
+      <div class="glass"><b>0</b><span>accounts required</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="summon">
+  <div class="wrap">
+    <h2>Always there. Never in the way.</h2>
+    <p class="lead">No tabs to hunt for, no app to switch to. Vigil sits in the menu bar and appears when you call it.</p>
+    <div class="grid">
+      <div class="card wide glass">
+        <div><h3>Press. Ask. Get back to work.</h3><p>A global shortcut opens Vigil above whatever you’re doing. Choose ⌥ Space, ⌃ Space, ⌃⌥ Space or ⌘⇧ Space in Settings.</p><p>If another app already owns your shortcut, Vigil says so in the menu and in Settings instead of failing quietly.</p></div>
+        <div class="kbd"><kbd>⌥</kbd><kbd style="min-width:140px">space</kbd></div>
+      </div>
+      <div class="card glass"><h3>It reads your selection.</h3><p>Highlight text in any app, then open Vigil. The selection is already in the composer, captured before Vigil takes focus.</p><p>Apps that don’t expose their selection use a clipboard fallback. Vigil asks for Accessibility access once, and explains why.</p></div>
+      <div class="card glass"><h3>Slash commands.</h3><p>Turn common jobs into a few keystrokes.</p>
+        <ul class="cmdl"><li><code>/explain</code>Break a passage down in plain terms</li><li><code>/fix</code>Find and repair bugs or errors</li><li><code>/summarize</code>Shrink long text to the point</li><li><code>/rewrite</code>Improve clarity and flow</li><li><code>/translate</code>Move text between languages</li><li><code>/code</code>Get working code with edge cases</li></ul></div>
+      <div class="card glass"><h3>Popover or full window.</h3><p>Quick questions stay in the compact popover. For long sessions, open the full window, which remembers its size and position.</p><p>Left-click the menu bar icon to toggle. Right-click for New Conversation, Settings, Launch at Login and Quit.</p></div>
+      <div class="card glass"><h3>Status at a glance.</h3><p>The menu bar icon changes while Vigil is answering, and again when a reply is waiting. Optional notifications tell you when a long answer finishes, only when Vigil is unfocused or always.</p><p>Choose Default, Glass or Pop as the sound.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="models">
+  <div class="wrap center">
+    <h2>Your models. Your choice.</h2>
+    <p class="lead">Vigil doesn’t lock you into one AI. Connect the providers you already use and switch between them in one click from the composer.</p>
+    <div class="provs" style="text-align:left">
+      <div class="glass"><h3>Groq</h3><p>Very fast open-weight models for answers that arrive almost instantly.</p><small>openai/gpt-oss-20b</small></div>
+      <div class="glass"><h3>OpenAI</h3><p>GPT models, including newer reasoning models, with vision support.</p><small>gpt-4o-mini</small></div>
+      <div class="glass"><h3>Anthropic</h3><p>Claude models for careful writing, analysis and code.</p><small>claude-sonnet-5-5</small></div>
+      <div class="glass"><h3>Ollama</h3><p>Run models locally on your Mac. No key, no cloud, works offline. Set a custom host if you run it elsewhere.</p><small>llama3</small></div>
+    </div>
+    <div class="grid" style="text-align:left">
+      <div class="card glass"><h3>Every thread remembers.</h3><p>Each conversation keeps its own provider and model. A new thread starts from the last model you picked, so your daily driver is always one tap away.</p></div>
+      <div class="card glass"><h3>Test before you trust.</h3><p>Every provider card has a Test connection button that also loads the models your key can use. A first-run setup walks you through it in under a minute.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap center">
+    <h2>Everything a good assistant should do.</h2>
+    <p class="lead">Built for the way you actually work: many questions, many threads, no waiting.</p>
+    <div class="feat">
+      <div class="glass"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><h4>Streams across threads</h4><p>Start a reply, switch to another conversation, and the first one keeps writing in the background.</p></div>
+      <div class="glass"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="1.5"/><path d="M21 16l-5-4-9 8"/></svg><h4>Vision input</h4><p>Paste with ⌘V, drag and drop, or pick images. Vigil downsizes them and sends them to vision models.</p></div>
+      <div class="glass"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg><h4>Files and scanned PDFs</h4><p>Attach documents. Vigil extracts the text, uses on-device OCR on scans, and explains plainly when a file can’t be read.</p></div>
+      <div class="glass"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 109-9"/><path d="M3 4v5h5"/></svg><h4>Regenerate without regret</h4><p>Every regenerated answer is kept. Flip between versions, and a failed attempt falls back to the one you had.</p></div>
+      <div class="glass"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></svg><h4>Edit and resend</h4><p>Fix an earlier message and run it again. Changed your mind? Undo brings back the replies it removed.</p></div>
+      <div class="glass"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 8l7-5 7 5M5 16l7 5 7-5"/></svg><h4>Honest about context</h4><p>When a long chat outgrows the model’s window, Vigil shows exactly where older messages stopped being sent.</p></div>
+      <div class="glass"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></svg><h4>Dictate and listen</h4><p>Speak your prompt and it’s added to what you’ve typed. Have answers read aloud, with one tap to stop.</p></div>
+      <div class="glass"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg><h4>Auto-titled, renamable</h4><p>Threads name themselves from the first exchange. Rename one and the title stays yours.</p></div>
+      <div class="glass"><svg viewBox="0 0 24 24"><path d="M9 4H5a2 2 0 00-2 2v12a2 2 0 002 2h4M15 8l5 4-5 4M20 12H9"/></svg><h4>Export and backup</h4><p>Copy a thread as Markdown, save it as a file, or back up and restore all your threads as JSON.</p></div>
+      <div class="glass"><svg viewBox="0 0 24 24"><path d="M12 8v5l3 2"/><circle cx="12" cy="12" r="9"/></svg><h4>Prompt history</h4><p>Press ↑ and ↓ in the composer to cycle through what you asked before. Nothing to retype.</p></div>
+      <div class="glass"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg><h4>Per-thread tuning</h4><p>Override the persona and temperature for a single conversation without touching your defaults.</p></div>
+      <div class="glass"><svg viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg><h4>Temporary chat</h4><p>Press ⌘⇧T for a conversation that never enters your history. Ask, then it’s gone.</p></div>
+    </div>
+
+    <div class="grid" style="text-align:left;margin-top:40px">
+      <div class="card glass"><h3>Keep every answer.</h3><p>Regenerate as often as you like. Earlier replies stay one tap away, so you never lose the good one.</p>
+        <div class="ver"><span>Reply</span><b>‹</b><b>2 of 3</b><b>›</b></div>
+        <div class="trim">Earlier messages are no longer sent to the model</div>
+        <p style="font-size:15px">That divider is Vigil’s context notice. It uses the same rule that builds the request, so it can never disagree with what was really sent.</p></div>
+      <div class="card glass"><h3>Many threads, all alive.</h3><p>Start, open or delete conversations while a reply is still arriving.</p>
+        <div class="thr"><div><span>Release notes draft</span><em>writing…</em></div><div><span>Fix login redirect</span><em>writing…</em></div><div><span>Trip itinerary</span><span style="color:var(--muted)">Groq · llama</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="personas">
+  <div class="wrap center">
+    <h2>One assistant. Many minds.</h2>
+    <p class="lead">Pick a persona for the job, set how long answers should be, or write your own instructions.</p>
+    <div class="pers">
+      <div class="glass"><h4>Standard</h4><p>Clear, conversational and well structured. The all-round default.</p></div>
+      <div class="glass"><h4>Coder</h4><p>Idiomatic code in tagged blocks, with edge cases and likely bugs called out.</p></div>
+      <div class="glass"><h4>Editor</h4><p>Improves grammar and flow, keeps your voice, then lists what changed.</p></div>
+      <div class="glass"><h4>Translator</h4><p>Faithful translation that keeps tone, formatting and proper nouns.</p></div>
+      <div class="glass"><h4>Concise</h4><p>As few words as possible, no preamble, no loss of accuracy.</p></div>
+      <div class="glass"><h4>Custom</h4><p>Write your own system prompt. Response length: Brief, Balanced or Detailed.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="style">
+  <div class="wrap">
+    <div class="grid" style="margin-top:0">
+      <div class="card wide glass">
+        <div><h2 style="font-size:clamp(32px,4.6vw,52px)">Made to look expensive.</h2><p class="lead" style="font-size:19px">Four dark themes, four accents and four interface typefaces. Film grain and a slow ambient backdrop give the glass real depth. Try it: the colors on this page change with your choice.</p></div>
+        <div>
+          <div class="sws" id="themes" style="margin-top:0">
+            <button class="sw" data-t="obsidian" aria-pressed="true"><i style="background:linear-gradient(#15171b,#0a0b0d)"></i>Obsidian</button>
+            <button class="sw" data-t="brass" aria-pressed="false"><i style="background:linear-gradient(#1a1611,#0d0b08)"></i>Brass Studio</button>
+            <button class="sw" data-t="ice" aria-pressed="false"><i style="background:linear-gradient(#101720,#070b10)"></i>Nordic Ice</button>
+            <button class="sw" data-t="ember" aria-pressed="false"><i style="background:linear-gradient(#1c1311,#0e0807)"></i>Ember Night</button>
+          </div>
+          <div class="acc" id="accents">Accent
+            <button data-c="#cfb174" aria-label="Brass" aria-pressed="true" style="background:#cfb174"></button>
+            <button data-c="#8db7d9" aria-label="Ice" aria-pressed="false" style="background:#8db7d9"></button>
+            <button data-c="#ec8b56" aria-label="Ember" aria-pressed="false" style="background:#ec8b56"></button>
+            <button data-c="#408af5" aria-label="Blue" aria-pressed="false" style="background:#408af5"></button>
+          </div>
+        </div>
+      </div>
+      <div class="card glass"><h3>Code that reads well.</h3><p>Markdown renders in a refined serif theme. Code blocks get built-in syntax highlighting, a language label, line count and one-click copy.</p><div class="tags"><span>swift</span><span>python</span><span>js</span><span>sql</span><span>bash</span><span>json</span></div></div>
+      <div class="card glass"><h3>Type it your way.</h3><p>Choose System, Serif, Rounded or Monospaced for the whole interface, and adjust text size and color. Changes apply live, with no restart.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="privacy">
+  <div class="wrap">
+    <h2>Private by design.</h2>
+    <p class="lead">Vigil has no account and no server of its own. Your conversations stay on your Mac.</p>
+    <div class="panel glass"><table class="tbl" style="position:relative;z-index:1">
+      <tr><td>API keys</td><td>Stored in the macOS Keychain. Never in a file, never in a backup.</td></tr>
+      <tr><td>Conversations</td><td>Saved as local JSON in your Application Support folder, with owner-only permissions. A damaged file is backed up, not erased.</td></tr>
+      <tr><td>What leaves your Mac</td><td>Only what you send to the provider you chose. With Ollama, nothing leaves at all.</td></tr>
+      <tr><td>Temporary chat</td><td>⌘⇧T opens a conversation that never enters your history.</td></tr>
+      <tr><td>Your data, portable</td><td>Export a thread as Markdown, or back up and restore everything as JSON.</td></tr>
+      <tr><td>Permissions</td><td>Accessibility to read your selection, Speech and Microphone for dictation, Notifications for alerts. Each is optional.</td></tr>
+    </table></div>
+  </div>
+</section>
+
+<section id="specs">
+  <div class="wrap">
+    <h2>Quick keys.</h2>
+    <div class="panel glass"><table class="tbl" style="position:relative;z-index:1">
+      <tr><td>Open Vigil anywhere</td><td>⌥ Space (customizable)</td></tr>
+      <tr><td>New conversation</td><td>⌘ N</td></tr>
+      <tr><td>Temporary chat</td><td>⌘ ⇧ T</td></tr>
+      <tr><td>Open full window</td><td>⌘ ⇧ W</td></tr>
+      <tr><td>Copy thread as Markdown</td><td>⌘ ⇧ C</td></tr>
+      <tr><td>Settings</td><td>⌘ ,</td></tr>
+      <tr><td>Previous prompts</td><td>↑ and ↓ in the composer</td></tr>
+      <tr><td>Paste screenshot or file</td><td>⌘ V</td></tr>
+    </table></div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>Questions, answered.</h2>
+    <div class="panel glass">
+      <details><summary>Do I need an account?</summary><p>No. Vigil has no sign-up. You add your own API key for one provider, or use Ollama with no key at all. Get a key here: <a href="https://console.groq.com/keys" target="_blank" rel="noopener">Groq</a> (has a free tier), <a href="https://platform.openai.com/api-keys" target="_blank" rel="noopener">OpenAI</a> or <a href="https://console.anthropic.com/settings/keys" target="_blank" rel="noopener">Anthropic</a>. <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a> needs no key and runs locally on your Mac.</p></details>
+      <details><summary>Does Vigil cost anything?</summary><p>Vigil itself is free. Cloud providers bill you directly for usage on your own key. Ollama runs on your Mac at no cost.</p></details>
+      <details><summary>Where is my data stored?</summary><p>Conversations are plain JSON in ~/Library/Application Support/Vigil, and attached images are kept in its images folder. Keys live in the Keychain.</p></details>
+      <details><summary>Why does it ask for Accessibility access?</summary><p>That’s how macOS lets an app read the text you’ve selected in another app. If you skip it, you can still copy text and paste it into Vigil.</p></details>
+      <details><summary>Can it work offline?</summary><p>Yes, with Ollama and a downloaded model. Chats then never leave your Mac.</p></details>
+      <details><summary>Can I move my conversations to another Mac?</summary><p>Use Backup JSON in Settings, then Restore on the other Mac. Backups exclude API keys and images.</p></details>
+      <details><summary>Will it show in my Dock?</summary><p>Only while a window is open. Otherwise Vigil stays in the menu bar. You can also set it to launch at login.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="download">
+  <div class="wrap dl">
+    <div class="icon"><img class="logo" src="data:image/webp;base64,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" alt="Vigil app icon" width="170" height="170"></div>
+    <h2 style="margin-inline:auto">Download Vigil.</h2>
+    <p class="lead" style="margin-inline:auto">Free for macOS. Add your own API key, or point it at Ollama.</p>
+    <p style="margin:34px 0 10px"><a class="pill" id="dmg" href="Vigil.dmg" download style="font-size:19px;padding:15px 36px">Download Vigil.dmg</a></p>
+    <p class="req">Version 1.0.0 · Requires macOS 13 or later · Apple silicon and Intel · MIT License · Open Source</p>
+    <ol class="steps">
+      <li class="glass"><b>Open the disk image</b>Double-click Vigil.dmg after it downloads.</li>
+      <li class="glass"><b>Drag to Applications</b>Drop Vigil onto the Applications folder, then launch it.</li>
+      <li class="glass"><b>Connect a model</b>Choose a provider, paste your key and test it. Setup takes under a minute.</li>
+    </ol>
+    <div class="note glass">
+      <b>Opening Vigil for the first time</b>
+      <p>Vigil 1.0.0 is an unsigned build, so macOS may block it the first time you open it. After dragging it to Applications, run this once in Terminal:</p>
+      <div class="cmd"><code id="cmdtxt">xattr -cr /Applications/Vigil.app</code><button id="cp" type="button">Copy</button></div>
+      <p>Prefer no Terminal? Try to open Vigil, then go to <b style="display:inline;font-size:inherit;color:#fff">System Settings → Privacy &amp; Security</b>, scroll to the Security section and click <b style="display:inline;font-size:inherit;color:#fff">Open Anyway</b>.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="fl">
+    <a href="https://github.com/Dawn4-debug/Vigil" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://github.com/Dawn4-debug/Vigil/issues" target="_blank" rel="noopener">Report an issue</a>
+  </div>
+  Vigil is an independent app. Groq, OpenAI, Anthropic and Ollama are trademarks of their respective owners. Mac and macOS are trademarks of Apple Inc.
+</footer>
+<div id="toast" class="glass" role="status"></div>
+
+<script>
+// TODO: replace YOUR-USERNAME below with your GitHub username (in the DMG link here and the GitHub links in the footer).
+// If DMG_URL is ever set to "", the download button tells visitors the build isn't published yet.
+var DMG_URL = "https://github.com/Dawn4-debug/Vigil/releases/download/v1.0.0/Vigil-1.0.0.dmg";
+(function(){
+  var root=document.documentElement,t=document.getElementById("toast"),timer;
+  function toast(m){t.textContent=m;t.classList.add("show");clearTimeout(timer);timer=setTimeout(function(){t.classList.remove("show")},3200)}
+  var dmg=document.getElementById("dmg");
+  if(DMG_URL){dmg.href=DMG_URL}
+  else{
+    dmg.addEventListener("click",function(e){e.preventDefault();toast("The Vigil installer isn’t published yet. Check back soon.")});
+  }
+  var cp=document.getElementById("cp");
+  if(cp){cp.addEventListener("click",function(){
+    var txt=document.getElementById("cmdtxt").textContent;
+    function done(){cp.textContent="Copied";setTimeout(function(){cp.textContent="Copy"},1500)}
+    function fallback(){var ta=document.createElement("textarea");ta.value=txt;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy")}catch(e){}document.body.removeChild(ta);done()}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,fallback)}else{fallback()}
+  })}
+  // glass highlight follows the pointer
+  document.addEventListener("pointermove",function(e){
+    var g=e.target.closest&&e.target.closest(".glass");if(!g)return;
+    var r=g.getBoundingClientRect();g.style.setProperty("--mx",(e.clientX-r.left)+"px");g.style.setProperty("--my",(e.clientY-r.top)+"px");
+  });
+  // themes and accents
+  var themes={obsidian:["#cfb174","#8db7d9","#ec8b56","#07080a"],brass:["#cfb174","#b8864a","#7a5a2c","#0b0906"],ice:["#8db7d9","#4f7fa8","#a9d4f0","#060a10"],ember:["#ec8b56","#c2492f","#e0a458","#0c0706"]};
+  function press(group,btn){[].forEach.call(group.querySelectorAll("button"),function(b){b.setAttribute("aria-pressed",b===btn)})}
+  var th=document.getElementById("themes");
+  th.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;var v=themes[b.dataset.t];
+    root.style.setProperty("--a",v[0]);root.style.setProperty("--a2",v[1]);root.style.setProperty("--a3",v[2]);root.style.setProperty("--bg",v[3]);press(th,b);press(ac,null)});
+  var ac=document.getElementById("accents");
+  ac.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;root.style.setProperty("--a",b.dataset.c);press(ac,b)});
+  // gentle reveal on scroll
+  var calm=window.matchMedia("(prefers-reduced-motion:reduce)").matches;
+  if(!calm&&"IntersectionObserver"in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.12});
+    [].forEach.call(document.querySelectorAll(".card,.feat>div,.pers>div,.provs>div,.steps li,.panel,.stats>div,.note"),function(n){n.classList.add("rv");io.observe(n)});
+  }
+  // typing demo
+  var full="The selected passage says your connection pool ran out of free sockets when traffic spiked. Idle connections were never released after the deploy, so new requests had to wait. Friday’s timeout fix helps, but a flaky CI test suggests the cleanup still races under load.";
+  var el=document.getElementById("typed"),i=0;
+  if(window.matchMedia("(prefers-reduced-motion:reduce)").matches){el.textContent=full;return}
+  el.innerHTML='<span class="caret"></span>';
+  function tick(){if(i<=full.length){el.innerHTML=full.slice(0,i)+'<span class="caret"></span>';i+=2;setTimeout(tick,22)}else{el.textContent=full}}
+  setTimeout(tick,900);
+})();
+</script>
+</body>
+</html>
